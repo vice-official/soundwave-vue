@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="f9568bbe-1e68-4d72-b972-cd483bab8dd2" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Vue Composition API Component" />
+        <option value="TypeScript File" />
+      </list>
+    </option>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3
+}</component>
+  <component name="ProjectId" id="3MH59UgMvdlV9xGe4ANjcngjfsH" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager&quot;: &quot;true&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;C:\\frontend-projects\\vue-soundwave\\soundwave\\node_modules\\typescript\\lib&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  },
+  &quot;keyToStringList&quot;: {
+    &quot;vue.recent.templates&quot;: [
+      &quot;Vue Composition API Component&quot;
+    ]
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\frontend-projects\vue-soundwave\soundwave\src\shared\ui" />
+      <recent name="C:\frontend-projects\vue-soundwave\soundwave\src\shared" />
+      <recent name="C:\frontend-projects\vue-soundwave\soundwave\public\images\covers" />
+      <recent name="C:\frontend-projects\vue-soundwave\soundwave\src\entities\track\model" />
+      <recent name="C:\frontend-projects\vue-soundwave\soundwave\src\assets" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-f27c65a3e318-JavaScript-WS-251.23774.424" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="f9568bbe-1e68-4d72-b972-cd483bab8dd2" name="Changes" comment="" />
+      <created>1794994500301</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1794994500301</updated>
+      <workItem from="1794994501343" duration="10414000" />
+      <workItem from="1795036455213" duration="4377000" />
+      <workItem from="1795040902568" duration="1313000" />
+      <workItem from="1795075993595" duration="2239000" />
+      <workItem from="1795078264781" duration="9455000" />
+      <workItem from="1795292523255" duration="1609000" />
+      <workItem from="1795535592703" duration="19000" />
+      <workItem from="1795705027190" duration="3193000" />
+      <workItem from="1795708720991" duration="22000" />
+      <workItem from="1795708788517" duration="6991000" />
+      <workItem from="1795719179853" duration="12547000" />
+      <workItem from="1795817311452" duration="1480000" />
+      <workItem from="1795865980396" duration="3490000" />
+      <workItem from="1795882357423" duration="5144000" />
+      <workItem from="1795899086957" duration="8466000" />
+      <workItem from="1795947400374" duration="380000" />
+      <workItem from="1795988470957" duration="8149000" />
+      <workItem from="1796041660661" duration="17000" />
+      <workItem from="1796046144536" duration="717000" />
+      <workItem from="1796204625756" duration="169000" />
+      <workItem from="1796479844043" duration="5545000" />
+      <workItem from="1796758012775" duration="601000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
